@@ -9,7 +9,7 @@ export function SummaryCardsGrid({ metrics }: SummaryCardsGridProps) {
   return (
     <section
       aria-label="Financial summary"
-      className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4"
+      className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3"
     >
       {metrics.map((metric) => (
         <SummaryCard key={metric.id} metric={metric} />
